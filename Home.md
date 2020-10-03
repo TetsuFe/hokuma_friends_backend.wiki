@@ -1,5 +1,8 @@
 デプロイ記録
 
+参考: https://qiita.com/tuuuuuuken/items/d07085d45c453704540b
+
+```
 $ serverless deploy
 Serverless: Packaging service...
 Serverless: Excluding development dependencies...
@@ -27,4 +30,4 @@ functions:
   artisan: hokuma-friends-backend-dev-artisan
 layers:
   None
-
+```
